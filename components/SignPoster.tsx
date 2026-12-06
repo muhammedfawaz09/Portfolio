@@ -32,8 +32,8 @@ const href = (label: string) => socials.find((s) => s.label === label)?.href ?? 
  */
 const LAMPS = [
   { label: "LinkedIn", href: href("LinkedIn"), color: "#0a66c2", Mark: LinkedInMark, lens: "matrix(33 16 0 50 1038.3 417.3)", pos: box(1038, 412, 118, 118) },
-  { label: "Behance", href: href("Behance"), color: "#1769ff", Mark: BehanceMark, lens: "matrix(36.7 16.7 0 53.5 1046.7 560.7)", pos: box(1047, 555, 122, 122) },
-  { label: "Gmail", href: profile.gmail, color: "#ffffff", Mark: GmailMark, lens: "matrix(38 17 0 58 1053.7 713)", pos: box(1054, 708, 122, 122) },
+  { label: "Gmail", href: profile.gmail, color: "#ffffff", Mark: GmailMark, lens: "matrix(36.7 16.7 0 53.5 1046.7 560.7)", pos: box(1047, 555, 122, 122) },
+  { label: "Behance", href: href("Behance"), color: "#1769ff", Mark: BehanceMark, lens: "matrix(38 17 0 58 1053.7 713)", pos: box(1054, 708, 122, 122) },
 ];
 /** Unit circle -> the glass of the round mirror. */
 const MIRROR = "matrix(168.5 -85.7 0 195.6 636.5 410)";
