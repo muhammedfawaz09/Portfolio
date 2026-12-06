@@ -39,7 +39,7 @@ export default function About() {
           <div className="meta-col" style={v(2)}>
             <p className="label fade-up" style={v(3)}>Contact</p>
             <div className="meta-value fade-up" style={v(4)}>
-              <a className="arrow-link" href={`mailto:${profile.email}`}>
+              <a className="arrow-link" href={profile.gmail} target="_blank" rel="noopener noreferrer">
                 Email <Arrow />
               </a>
               {socials.slice(0, 2).map((s) => (
@@ -115,7 +115,7 @@ export default function About() {
         </a>
 
         <div className="page-foot">
-          <span>© 2026 {profile.name}</span>
+          <span>© {profile.name}</span>
           <span>{profile.base}</span>
         </div>
       </div>

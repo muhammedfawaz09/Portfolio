@@ -4,7 +4,7 @@ import SignPoster from "@/components/SignPoster";
 import { profile } from "@/lib/data";
 
 /** Text shown on the yellow street sign, cycled with a scramble swap. */
-const SIGN_LABELS = ["Creative Developer", profile.name, "UI/UX Designer", "Product Designer"];
+const SIGN_LABELS = [profile.name, "UI/UX Designer", "Product Designer"];
 
 export default function Home() {
   return (

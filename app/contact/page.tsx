@@ -20,7 +20,7 @@ export default function Contact() {
         <div className="rule" style={v(1)} />
 
         <div className="contact-links">
-          <a className="arrow-link fade-up" style={v(1)} href={`mailto:${profile.email}`}>
+          <a className="arrow-link fade-up" style={v(1)} href={profile.gmail} target="_blank" rel="noopener noreferrer">
             {profile.email} <Arrow />
           </a>
           {profile.phones.map((p) => (

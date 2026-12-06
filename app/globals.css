@@ -633,10 +633,10 @@ html:not(.is-entered) body {
   opacity: 1;
   transform: translate(0, -50%);
 }
+/* touch screens: no name tags beside the lamps */
 @media (hover: none) {
   .poster__lamp-tag {
-    opacity: 1;
-    transform: translate(0, -50%);
+    display: none;
   }
 }
 

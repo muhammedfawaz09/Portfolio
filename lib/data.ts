@@ -9,6 +9,8 @@ export const profile = {
   bio: "My journey in the creative industry has been marked by a relentless pursuit of user-centered design excellence and innovation. As a UX/UI specialist, I bring a unique blend of creativity and technical expertise to every project, focusing on user research, interaction design, and visual storytelling. My work is driven by a passion for creating intuitive and engaging user experiences, constantly seeking new ways to enhance my craft.",
   cv: "/assets/cv.pdf",
   email: "contact.muhammedfawaz@gmail.com",
+  /** Opens a new message to `email` in Gmail (web, or the app on phones). */
+  gmail: "https://mail.google.com/mail/?view=cm&fs=1&to=contact.muhammedfawaz%40gmail.com",
   phones: [
     { country: "Qatar", number: "+974 7235 8872", href: "tel:+97472358872" },
     { country: "India", number: "+91 70340 90995", href: "tel:+917034090995" },
@@ -88,15 +90,15 @@ export const experience = [
 
 export const education = [
   {
-    school: "Professional Bootcamp",
-    degree: "UI/UX Designing",
-    period: "Aug 2023",
+    school: "Designboat UI UX School, Bangalore",
+    degree: "Certificate — UX & UI Design",
+    period: "Aug 2023 — Jan 2024",
     text: "User research, wireframing, prototyping and usability testing, with hands-on work in Figma and Adobe XD.",
   },
   {
-    school: "University of Calicut",
-    degree: "Bachelor of Arts — Multimedia",
-    period: "2019 — 2022",
+    school: "JDT Islam College of Arts and Science, Kozhikode",
+    degree: "BA — Multimedia",
+    period: "Jun 2019 — May 2022",
     text: "Graphic design, video production and animation — a foundation in visual communication and digital content.",
   },
 ];
